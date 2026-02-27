@@ -1,0 +1,11 @@
+ultralytics==8.3.0
+roboflow
+gradio
+pytesseract
+opencv-python
+pillow
+supervision
+torch
+torchvision
+numpy
+matplotlib
